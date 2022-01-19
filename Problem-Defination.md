@@ -2,13 +2,13 @@
 In the present pandemic situation, an institution needs a first aid kit in laboratory which dispenses cotton, band aid and ointment etc.  
 ### 3.1 Question and answer
 
-                                                         Table 1: Questions and answers 
+                                                         Table 1: Questions and Answers 
 |SI.No.|Questions|Answers|Objective/Constraint/Function|
 |------|---------|-------|-----------------------------|
 |1.|Should the machine be automatic?|The machine should be semi automatic|Objective|
 |2.|Should the machine be movable?|The machine should be portable and movable|Objective|
-|3.|What should be the dimensions of the machine?|The machine should be 1.5ft X 1.5ft X 1.5ft|Constraint|
-|4.|What should be the weight of the machine?|The machine should be at least 3kgs|Constraint|
+|3.|What should be the dimensions of the machine?|The machine's volume should be less than 5 cubic feet|Constraint|
+|4.|What should be the weight of the machine?|The machine should not be more than 3kgs|Constraint|
 |5.|Should the machine be easy to use?|The machine should be user friendly|Objective|
 |6.|What should be the cost of the machine?|The machine should be priced below 5000|Constraint|
 |7.|What should be the efficiency of the machine?|The machine should be able to dispense product within 10 seconds|Function|
@@ -18,14 +18,14 @@ In the present pandemic situation, an institution needs a first aid kit in labor
 
 ### 3.2 Basic Survey and requirements:
                                                             Table 2:Observation from Survey
-|SI.No.|Observation from survey|Requirements|
+|SI.No.|Observation from Survey|Requirements|
 |------|-----------------------|------------|
 |1.|Cost| The machine should be cheap and affordable|
 |2.|Weight of the machine| The machine should be light weight|
 |3.|Ease of usage| The machine should be user friendly|
 
 ### 3.3 Identifying Client's Objectives
-                                                            Table 3: Objectives identified 
+                                                            Table 3: Objectives Identified 
 |SI.No.| Objectives|
 |------|-----------|
 |1.|Machine should be semi automatic|
@@ -34,8 +34,27 @@ In the present pandemic situation, an institution needs a first aid kit in labor
 
 ### Problem Definition Version 1.1:-
 Design a semi automatic first aid dispenser, which is portable and user friendly.
-
+                                                                
+                                                           Table 4: Constraints Identified 
 ### 3.4 Identifying Constraints
 
 |SI.No.| Constraints|
-|1.|Machine should be 1.5ft x 1.5ft 
+|------|------------|
+|1.|Machine's volume should be less than 5 cubic feet|
+|2.|Machine should not be more than 3kgs|
+|3.|Machine should be below Rs. 5000|
+
+### Problem definition version 1.2:- 
+Design a semi automatic first aid dispenser, which is portable and user friendly. Machine's volume should be less than 5 cubic feet and weight should be less than 3kgs. The machine should not cost more than Rs. 5000
+
+### 3.5 Establish Functions
+                                                           Table 5: Functions Identified
+|SI.No.| Functions|
+|------|----------|
+|1.|Machine should be able to dispense product within 10 seconds|
+|2.|Machine should dispense different items for different buttons|
+|3.|Machine should be dispensing masks and other items when required|
+|4.|Machine should be sensing tablets while dispensing|
+
+### Problem Definition Version 1.3:-
+Design a semi automatic first aid dispenser, which is portable and user friendly. Machine's volume should be less than 5 cubic feet and weight should be less than 3kgs. The machine should not cost more than Rs. 5000. The machine should dispense different items for different buttons within 10 seconds. The machine should be dispensing items like masks, band aids etc. when required. The machine should be sensing tablets, band aids and other items while dispensing.
