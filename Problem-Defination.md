@@ -20,4 +20,22 @@ In the present pandemic situation, an institution needs a first aid kit in labor
                                                             Table 2:Observation from Survey
 |SI.No.|Observation from survey|Requirements|
 |------|-----------------------|------------|
-|1.|
+|1.|Cost| The machine should be cheap and affordable|
+|2.|Weight of the machine| The machine should be light weight|
+|3.|Ease of usage| The machine should be user friendly|
+
+### 3.3 Identifying Client's Objectives
+                                                            Table 3: Objectives identified 
+|SI.No.| Objectives|
+|------|-----------|
+|1.|Machine should be semi automatic|
+|2.|Machine should be movable|
+|3.|Machine should be user friendly|
+
+### Problem Definition Version 1.1:-
+Design a semi automatic first aid dispenser, which is portable and user friendly.
+
+### 3.4 Identifying Constraints
+
+|SI.No.| Constraints|
+|1.|Machine should be 1.5ft x 1.5ft 
