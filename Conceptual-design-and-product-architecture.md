@@ -8,6 +8,7 @@
 |4.|The machine should be sensing tablets while dispensing|
 
 ### 4.2 Functional Tree
+![2022-01-24 (2) - Copy](https://user-images.githubusercontent.com/97144995/150804200-53dd8b64-2811-4d41-a086-37c1bbf9bd95.png)
 
 ### 4.3 Morphological Chart
 
