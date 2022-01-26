@@ -5,4 +5,12 @@
 |3.|Arduino mega 2560 + wires|    |The Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.|  https://www.arduino.cc/en/Main/arduinoBoardMega2560|
 |4.| IR Sensor|    |The emitter is an IR LED and the detector is an IR photodiode. The IR photodiode is sensitive to the IR light emitted by an IR LED. The photo-diode’s resistance and output voltage change in proportion to the IR light received. This is the underlying working principle of the IR sensor.| https://robu.in/ir-sensor-working/#:~:text=The%20photo%2Ddiode's%20resistance%20and,back%20to%20the%20IR%20receiver.|
 |5.| Toy servo SG90|    |Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears.| https://circuitdigest.com/article/servo-motor-working-and-basics#:~:text=Servo%20motor%20works%20on%20PWM,(potentiometer)%20and%20some%20gears.|
-|6.| DC Motor |      |      The DC motor is the motor which converts the direct current into the mechanical work. It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”. And that force is the Lorentz force.| https://robu.in/working-principle-of-dc-motor/#:~:text=The%20DC%20motor%20is%20the,force%20is%20the%20Lorentz%20force.|           
+|6.| DC Motor |      |      The DC motor is the motor which converts the direct current into the mechanical work. It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”. And that force is the Lorentz force.| https://robu.in/working-principle-of-dc-motor/#:~:text=The%20DC%20motor%20is%20the,force%20is%20the%20Lorentz%20force.|       
+
+References:
+YouTube Videos: https://youtu.be/rbAeS274NLw
+                https://youtu.be/Z5GADxTa1sA
+                https://youtu.be/C7CYOOfb10s
+Websites: https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
+          https://create.arduino.cc/projecthub/Sevenmojoe/snacks-vending-machine-powered-by-arduino-f03296
+               
