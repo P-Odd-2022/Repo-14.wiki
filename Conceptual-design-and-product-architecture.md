@@ -14,4 +14,4 @@
 
 ### 4.3 Concept Generation
     DESIGN.1
-    [DocScanner Jan 26, 2022 2.07 PM (1).pdf](https://github.com/P-Odd-2022/Repo-14/files/7940272/DocScanner.Jan.26.2022.2.07.PM.1.pdf)
+   Uploading WhatsApp Image 2022-01-26 at 2.37.23 PM.jpeg…]()
