@@ -16,3 +16,7 @@
     DESIGN.1
    
 ![2022-01-26 (2)](https://user-images.githubusercontent.com/97144995/151135967-d74a21bc-8a98-4c58-979a-f0e070e49c2f.png)
+
+    DESIGN 2 
+
+![Vending machine 5](https://user-images.githubusercontent.com/97091110/151221491-cd533bdc-b8ef-4516-99a8-8c0dd7ceea2b.jpeg))
