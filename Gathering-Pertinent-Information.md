@@ -8,9 +8,11 @@
 |6.| DC Motor |      |      The DC motor is the motor which converts the direct current into the mechanical work. It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”. And that force is the Lorentz force.| https://robu.in/working-principle-of-dc-motor/#:~:text=The%20DC%20motor%20is%20the,force%20is%20the%20Lorentz%20force.|       
 
 References:
-YouTube Videos: https://youtu.be/rbAeS274NLw
-                https://youtu.be/Z5GADxTa1sA
-                https://youtu.be/C7CYOOfb10s
-Websites: https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
-          https://create.arduino.cc/projecthub/Sevenmojoe/snacks-vending-machine-powered-by-arduino-f03296
+
+YouTube Videos: https://youtu.be/rbAeS274NLw   
+                      https://youtu.be/Z5GADxTa1sA    
+      https://youtu.be/C7CYOOfb10s
+
+Websites: https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project 
+                                                                                                                                                                                                                                        
                
