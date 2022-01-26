@@ -14,4 +14,5 @@
 
 ### 4.3 Concept Generation
     DESIGN.1
-   Uploading WhatsApp Image 2022-01-26 at 2.37.23 PM.jpeg…]()
+   
+![2022-01-26 (2)](https://user-images.githubusercontent.com/97144995/151135967-d74a21bc-8a98-4c58-979a-f0e070e49c2f.png)
