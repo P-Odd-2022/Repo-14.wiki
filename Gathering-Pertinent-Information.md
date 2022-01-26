@@ -2,5 +2,5 @@
 |-------|------------------------|-----|---------------------|----|                                                                 
 |        |Electronics/Mechanical|      |                                                                                                                                                                                                    
 |1.|Breadboard 400 points|             |  Breadboards are designed to work with through-hole electronic components. These components have long metal leads that are designed to be inserted through holes in a printed circuit board (PCB) that are plated with a thin copper coating, which allows the components' leads to be soldered to the board. |https://www.sciencebuddies.org/science-fair-projects/references/how-to-use-a-breadboard#:~:text=Breadboards%20are%20designed%20to%20work,be%20soldered%20to%20the%20board.|                                                                                                                           
-|2.|Jumper wire (15cm)|
-|3.|                             
+|2.|Jumper wire (15cm)|               |Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.| http://blog.sparkfuneducation.com/what-is-jumper-wire#:~:text=Jumper%20wires%20are%20simply%20wires,change%20a%20circuit%20as%20needed.
+|3.|                          
