@@ -23,7 +23,7 @@
 |SI.No.| Function| Mean 1| Mean 2| Mean 3| Mean 4|
 |------|---------|-------|-------|-------|-------|
 |1.|Sensing|IR Sensor
-|||![ir sensor 4](https://user-images.githubusercontent.com/97091110/151384380-404ab0ff-348f-4a31-9f9b-43ae46a2eb65.jpg)|                                                                                                                           
+|||![ir sensor 4](https://user-images.githubusercontent.com/97091110/151384380-404ab0ff-348f-4a31-9f9b-43ae46a2eb65.jpg)|![touch sensor 2](https://user-images.githubusercontent.com/97091110/151392349-df72ae42-d7ec-4f73-93d0-a8fa4e72affe.jpg)                                                                                                                           
 
 ### 4.3 Concept Generation
     DESIGN.1
