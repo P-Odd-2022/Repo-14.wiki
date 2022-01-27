@@ -1,11 +1,20 @@
 ### 4.1 Establishing Functions
                                                       List of all identified functions
-|SI.No.| Functions|
-|------|----------|
-|1.|The machine should dispense product within 10 seconds|
-|2.|The machine should dispense different items for different buttons|
-|3.|The machine should dispense dettol as and when required|
-|4.|The machine should be sensing tablets while dispensing|
+|SI.No.| User Perspective | Designer Perspective|
+|------|------------------|---------------------|
+|1.|The machine should dispense product within 10 seconds| The machine should accept user's input
+||| The machine should process the command given|
+||| The machine should dispense the item|
+|2.|The machine should dispense different items for different buttons| The machine should accept user's input|
+|||The machine should understand the instruction and be able to differentiate between different commands|
+|||The machine should process the command|
+|||The machine should dispense the product|
+|3.|The machine should dispense Dettol as and when required| The machine should accept user's input|
+|||The machine should sense Dettol|
+|||The machine should dispense Dettol|
+|4.|The machine should be sensing tablets while dispensing| The machine should accept user's input
+|||The machine should sense tablets|
+|||The machine should dispense tablets|
 
 ### 4.2 Functional Tree
 ![2022-01-24 (2) - Copy](https://user-images.githubusercontent.com/97144995/150804200-53dd8b64-2811-4d41-a086-37c1bbf9bd95.png)
