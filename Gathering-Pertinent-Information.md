@@ -11,7 +11,7 @@ Different Models Of Vending Machines:
 |SI.No.| Image | Link |
 |------|-------|------|
 |1.|![arduino-vending-machine 3](https://user-images.githubusercontent.com/97091110/151278135-154e9996-68f7-4709-a5c8-4444fab31f24.jpg)|https://circuitdigest.com/project/arduino-based-vending-machine|
-|2.|
+|2.|![Medical vending machine 2](https://user-images.githubusercontent.com/97091110/151280605-a6b092fa-d796-4aec-a17b-c2cba704b9ac.jpg)|https://create.arduino.cc/projecthub/mihir-khara/medicine-reminder-and-vending-machine-18f063|
 
 References:
 
