@@ -22,7 +22,8 @@
 ### 4.3 Morphological Chart
 |SI.No.| Function| Mean 1| Mean 2| Mean 3| Mean 4|
 |------|---------|-------|-------|-------|-------|
-|1.|Sensing|
+|1.|Sensing|IR Sensor
+|||![ir sensor 4](https://user-images.githubusercontent.com/97091110/151384380-404ab0ff-348f-4a31-9f9b-43ae46a2eb65.jpg)|                                                                                                                           
 
 ### 4.3 Concept Generation
     DESIGN.1
