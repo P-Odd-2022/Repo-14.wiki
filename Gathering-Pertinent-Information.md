@@ -1,3 +1,5 @@
+### Components Used:
+
 |SI. No.|Components or Parts used|       Image       |Mechanism/working principle|Link|
 |-------|------------------------|-------------------|---------------------------|----|                                                                                                                                                                                                                                                                 
 |1.|Breadboard 400 points|![](https://cdn-learn.adafruit.com/guides/images/000/001/436/medium800thumb/halfbb_640px.gif) | Breadboards are designed to work with through-hole electronic components. These components have long metal leads that are designed to be inserted through holes in a printed circuit board (PCB) that are plated with a thin copper coating, which allows the components' leads to be soldered to the board. |https://www.sciencebuddies.org/science-fair-projects/references/how-to-use-a-breadboard#:~:text=Breadboards%20are%20designed%20to%20work,be%20soldered%20to%20the%20board.|                                                                                                                           
