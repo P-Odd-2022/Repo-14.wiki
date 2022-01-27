@@ -20,6 +20,9 @@
 ![2022-01-24 (2) - Copy](https://user-images.githubusercontent.com/97144995/150804200-53dd8b64-2811-4d41-a086-37c1bbf9bd95.png)
 
 ### 4.3 Morphological Chart
+|SI.No.| Function| Mean 1| Mean 2| Mean 3| Mean 4|
+|------|---------|-------|-------|-------|-------|
+|1.|Sensing|
 
 ### 4.3 Concept Generation
     DESIGN.1
