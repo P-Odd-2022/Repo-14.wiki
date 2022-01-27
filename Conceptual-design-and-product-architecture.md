@@ -22,8 +22,8 @@
 ### 4.3 Morphological Chart
 |SI.No.| Function| Mean 1| Mean 2| Mean 3| Mean 4|
 |------|---------|-------|-------|-------|-------|
-|1.|Sensing|IR Sensor| PIR Sensor| Touch Sensor|
-|||![ir sensor 4](https://user-images.githubusercontent.com/97091110/151384380-404ab0ff-348f-4a31-9f9b-43ae46a2eb65.jpg)|![pir sensor 2](https://user-images.githubusercontent.com/97091110/151394515-7a19d758-5515-417a-a911-bbf59dc6e643.jpg)|![touch sensor 2](https://user-images.githubusercontent.com/97091110/151392349-df72ae42-d7ec-4f73-93d0-a8fa4e72affe.jpg)                                                                                                                           
+|1.|Sensing|IR Sensor| PIR Sensor| Touch Sensor| Ultrasonic Sensor |
+|||![ir sensor 4](https://user-images.githubusercontent.com/97091110/151384380-404ab0ff-348f-4a31-9f9b-43ae46a2eb65.jpg)|![pir sensor 2](https://user-images.githubusercontent.com/97091110/151394515-7a19d758-5515-417a-a911-bbf59dc6e643.jpg)|![touch sensor 2](https://user-images.githubusercontent.com/97091110/151392349-df72ae42-d7ec-4f73-93d0-a8fa4e72affe.jpg)|![ultrasonic sensor 2](https://user-images.githubusercontent.com/97091110/151395487-14064bc0-68cd-411c-b1f1-2d4d3d8cda92.jpg)|                                                                                                                          
 
 ### 4.3 Concept Generation
     DESIGN.1
