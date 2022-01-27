@@ -7,7 +7,7 @@
 |5.| Toy servo SG90| ![](https://robu.in/wp-content/uploads/2015/10/9.jpg)   |Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears.| https://circuitdigest.com/article/servo-motor-working-and-basics#:~:text=Servo%20motor%20works%20on%20PWM,(potentiometer)%20and%20some%20gears.|
 |6.| DC Motor |   ![](https://potentiallabs.com/cart/image/cache/catalog/nov-dec/419viMKXWyL._SX425_-550x550w.jpg)   |      The DC motor is the motor which converts the direct current into the mechanical work. It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”. And that force is the Lorentz force.| https://robu.in/working-principle-of-dc-motor/#:~:text=The%20DC%20motor%20is%20the,force%20is%20the%20Lorentz%20force.|      
 
-Different Models Of Vending Machines:
+### Different Models Of Vending Machines:
 |SI.No.| Image | Link |
 |------|-------|------|
 |1.|![arduino-vending-machine 3](https://user-images.githubusercontent.com/97091110/151278135-154e9996-68f7-4709-a5c8-4444fab31f24.jpg)|https://circuitdigest.com/project/arduino-based-vending-machine|
