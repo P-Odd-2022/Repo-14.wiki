@@ -12,6 +12,7 @@ Different Models Of Vending Machines:
 |------|-------|------|
 |1.|![arduino-vending-machine 3](https://user-images.githubusercontent.com/97091110/151278135-154e9996-68f7-4709-a5c8-4444fab31f24.jpg)|https://circuitdigest.com/project/arduino-based-vending-machine|
 |2.|![Medical vending machine 2](https://user-images.githubusercontent.com/97091110/151280605-a6b092fa-d796-4aec-a17b-c2cba704b9ac.jpg)|https://create.arduino.cc/projecthub/mihir-khara/medicine-reminder-and-vending-machine-18f063|
+|3.|![Sanitiser dispensing machine 2](https://user-images.githubusercontent.com/97091110/151281285-4e36b36e-2a7d-49d7-9541-c4d6d125ced3.jpg)|https://www.instructables.com/Diy-Automatic-Sanitizer-Dispenser/|
 
 References:
 
