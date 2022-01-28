@@ -5,4 +5,3 @@
 |2.|Rakshita Wali|01fe21bec238|1647|
 |3.|Shreekant Chavan|01fe21bee105|1624|
 |4.|Vinod Soddi|01fe21bcs290|1618|
-|5.|Aditya Manjinal|01fe21bcs324|1670|
