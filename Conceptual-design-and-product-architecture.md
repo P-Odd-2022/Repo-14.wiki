@@ -33,3 +33,12 @@
     DESIGN 2 
 
 ![Vending machine 5](https://user-images.githubusercontent.com/97091110/151221491-cd533bdc-b8ef-4516-99a8-8c0dd7ceea2b.jpeg))
+
+    DESIGN 3
+
+![](![WhatsApp Image 2022-01-29 at 11 16 51 AM](https://user-images.githubusercontent.com/97141636/151649661-07270490-a422-4d18-9174-030041cfe754.jpeg))
+
+    DESIGN 4
+
+
+
