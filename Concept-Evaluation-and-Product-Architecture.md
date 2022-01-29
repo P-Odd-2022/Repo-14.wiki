@@ -8,7 +8,7 @@
 |5|MAINTENANCE|3|
 |6|USER FRIENDLY|2|
 
-# PUGH CHART
+# Pugh Chart
 |SL.NO|DESIGN OBJECTIVES|WEIGHTAGE|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |-----|-----------------|---------|--------|--------|--------|--------|
 |1|AESTHETICS||||||
